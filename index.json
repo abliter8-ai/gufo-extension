@@ -1494,12 +1494,12 @@
           "api_version": ">= 0.3.120, < 0.3.139",
           "benchmarks": "docs/benchmarks.json",
           "benchmarks_carried_over": "The three models were measured with extension 0.1.3 on Gufo 0.44.0. Only documentation, artwork, the Gufo Nix pin and manifest version, API range and help text changed. The kernels, model locks, cache threshold and decoding paths are unchanged.",
-          "digest": "sha256:a5abcbb51d9d9b17642cab4eaadc9f74a88a37692f4ff726d1120951f3ddaf32",
+          "digest": "sha256:a2eec0a03e4fbb2f36a3df5ff9a60ad0f75325fdc6fa5db8c20ce299beb5ffc8",
           "notes": "Adds Gufo 0.45.0 (API 0.3.138) support and retains Gufo 0.44.0 support. Verified an MTP prompt on the 2.18 bpw model with Gufo 0.45.0 on gfx1151.",
           "platforms": [
             "linux"
           ],
-          "revision": "1b657a0eb1bc14806b1f8080cfedf60b0385daf3",
+          "revision": "46cc45f92dd9a0ba57639a25a7709f03109b6a2d",
           "version": "0.1.4"
         },
         {
