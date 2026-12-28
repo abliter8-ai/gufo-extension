@@ -29,15 +29,15 @@
   "releases": [
     {
       "version": "0.1.4",
-      "revision": "025066815f315067f93021794ffbea413a78e622",
-      "digest": "sha256:8997c1f7389265493f804f59c78e56c83654d50b83818f69137cd03efda36159",
+      "revision": "1b657a0eb1bc14806b1f8080cfedf60b0385daf3",
+      "digest": "sha256:a5abcbb51d9d9b17642cab4eaadc9f74a88a37692f4ff726d1120951f3ddaf32",
       "api_version": ">= 0.3.120, < 0.3.139",
       "platforms": [
         "linux"
       ],
       "benchmarks": "docs/benchmarks.json",
-      "benchmarks_carried_over": "Only api_version and version change in extension.json, to allow Gufo 0.45.0 (extension API 0.3.138); no kernel, decoding, drafting, vision, or tokenizer change. The runs measured 0.1.3 on Gufo 0.44.0.",
-      "notes": "Allows Gufo 0.45.0 (extension API 0.3.138) with no C++/HIP code changes: only version (0.1.4) and api_version (>= 0.3.120, < 0.3.139) move in extension.json. Verified clean build, install, and model registration inside ghcr.io/gufo-org/toolboxes/gufo-runtime:0.45.0 (gufo 0.45.0, API 0.3.138)."
+      "benchmarks_carried_over": "The three models were measured with extension 0.1.3 on Gufo 0.44.0. Only documentation, artwork, the Gufo Nix pin and manifest version, API range and help text changed. The kernels, model locks, cache threshold and decoding paths are unchanged.",
+      "notes": "Adds Gufo 0.45.0 (API 0.3.138) support and retains Gufo 0.44.0 support. Verified an MTP prompt on the 2.18 bpw model with Gufo 0.45.0 on gfx1151."
     },
     {
       "version": "0.1.3",
